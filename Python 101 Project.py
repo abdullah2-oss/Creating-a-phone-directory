@@ -20,7 +20,7 @@ def is_valid_number(number): # Define a function to check if a phone number is v
 
     return True                 # Return True if all validation checks pass
 
-def find_number_by_name():
+def find_name_by_number():
     phone_number = input("Enter phone number: ")
     if is_valid_number(phone_number):             # Check if the entered phone number is valid
         for number in phone_book:
@@ -31,7 +31,7 @@ def find_number_by_name():
     else:
         print('The phone number is invalid.')
 
-def find_number_by_number():
+def find_number_by_name():
     name = input("Enter the name: ")
     for number, owner in phone_book.items():             # Loop through dictionary keys and values
         if owner == name:
@@ -49,6 +49,6 @@ def add_new_contact():
         print('The phone number is invalid.')
 
 
-find_number_by_number()
+find_name_by_number()
 find_number_by_name()
 add_new_contact()
